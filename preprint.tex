@@ -1,0 +1,257 @@
+% Build twice with XeLaTeX. Requires the ctex and Fandol packages.
+\documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}
+\usepackage[top=23mm,bottom=23mm,left=25mm,right=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{xcolor}
+\definecolor{inklink}{HTML}{164A59}
+\usepackage[unicode,colorlinks,linkcolor=inklink,citecolor=inklink,urlcolor=inklink]{hyperref}
+\hypersetup{pdfauthor={SHIN09-git},pdftitle={七点统计预测方格交换降能概率的锐界},
+  pdfsubject={Sharp minimax error for nearest-neighbor exchange on the square lattice}}
+\ctexset{section={format=\large\bfseries\raggedright,name={,},number=\arabic{section},
+  aftername=\hspace{0.65em},beforeskip=1.05ex plus .3ex,afterskip=.55ex plus .15ex}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2.4pt plus .4pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\newcommand{\lead}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Cstar}{\frac{5}{64}}
+\begin{document}
+\pagestyle{plain}
+
+\begin{center}
+{\LARGE\bfseries 七点统计预测方格交换降能概率的锐界\par}
+\smallskip
+{\large A sharp \(5/64\) bound for predicting downhill exchanges\\
+from seven-site statistics on the square lattice\par}
+\medskip
+{\normalsize SHIN09-git \quad · \quad 2026 年 11 月 30 日 \quad · \quad 预印本 v1.0.0\par}
+\end{center}
+
+\noindent\textbf{摘要}\quad
+在二元等成分周期方格上，从全部最近邻键中均匀选一条，交换两端并判断能量是否严格下降。
+观测量包含所有位移的两点统计，以及预定视野内至多七个格点的全部排列频率。
+对每个固定跨度 \(R\ge3\)，最优预测器在任意大有限样品上的最坏绝对误差上确界为 \(5/64\)。
+上界来自局部降能指示函数的八点系数。为证明锐性，我们构造观测量严格相同的有限周期样品对，使降能概率之差趋于 \(5/32\)。
+
+\smallskip
+\noindent\textbf{Abstract}\quad
+For an equiatomic binary configuration on a square torus, we ask how accurately
+one can predict the probability that a uniformly chosen nearest-neighbor exchange
+strictly lowers the unlike-bond energy. The data comprise all directional pair
+frequencies at every displacement and all labelled marginals on at most seven
+sites within a prescribed window. For every fixed coordinate span \(R\ge3\),
+the supremum over finite even side lengths of the minimax absolute error is
+\(5/64\). A local spin-product expansion gives the upper bound. Explicit finite
+pairs match all observed data exactly while their downhill probabilities differ
+by an amount tending to \(5/32\).
+
+\section{观测量与主定理}
+取偶数 \(L\ge4\)，令 \(\Lambda_L=(\Z/L\Z)^2\)，\(N=L^2\)。
+格点自旋 \(\sigma_v\in\{+1,-1\}\) 代表 A、B 两种原子，且各占一半。
+以 \(\mathcal E_L\) 记 \(2N\) 条无向最近邻键。每条异种键的能量代价相同，
+\[
+ \mathcal H(\sigma)=J\!\sum_{\{u,v\}\in\mathcal E_L}\!{\bf1}_{\sigma_u\ne\sigma_v},
+ \quad J>0,\qquad
+ p(\sigma)=\frac{1}{2N}\sum_{e\in\mathcal E_L}
+ {\bf1}_{\mathcal H(\sigma^e)<\mathcal H(\sigma)} .
+\]
+\(\sigma^e\) 表示交换键 \(e\) 两端后的构型。同种键和等能交换均计入分母。
+采用 Metropolis 接受率时，所有严格降能的提议都会被接受。
+
+对于点集 \(S\) 和指定填法 \(\eta\)，排列频率是满足
+\(\sigma_{v+s}=\eta_s\)（所有 \(s\in S\)）的平移起点 \(v\) 所占比例。
+数据 \(D_R\) 收录所有有向位移上的二点排列频率，并收录所有可放入
+\(\{0,\ldots,R\}^2\)、含一至七个不同环面格点的 \(S\) 的全部填法频率。所有平移按周期计算，保留方向。
+预测器知道 \(L,R\)。定义
+\[
+ E_L(R)=\inf_h\,\max_{\sigma}\,\big|h(D_R(\sigma))-p(\sigma)\big| ,
+\]
+其中最大值遍历等成分构型，\(h\) 可为观测量的任意函数。
+
+\lead{定理}
+对每个固定整数 \(R\ge3\)，有
+\begin{equation}
+ \lim_{\substack{L\to\infty\\ L\ {\rm even}}}E_L(R)
+ =\sup_{\substack{L\ge4\\L\ {\rm even}}}E_L(R)=\Cstar .
+ \label{main}
+\end{equation}
+固定 \(L\) 后，按相同 \(D_R\) 分组。一组内最优预测为最大与最小 \(p\) 的中点。
+故 \(E_L(R)\) 等于所有同数据构型对中最大概率差的一半。式 \eqref{main} 的常数是
+7.8125 个百分点，相应的概率差上确界为 15.625 个百分点。
+
+\newpage
+\section{上界来自八点乘积}
+对一条水平键 \(e=\{u,v\}\)，令 \(D_e\) 包含两端和每端的三个外邻，形状如下。竖直键取其转置。
+\[
+  \begin{array}{cccc}
+     & a_2 & b_2 & \\
+     a_1 & \boxed{u} & \boxed{v} & b_1\\
+     & a_3 & b_3 &
+  \end{array}
+\]
+中心同种时能量不变。中心异种时，中心键仍是异种键，六条外侧键各自翻转同异状态。
+若其中原有 \(k\) 条异种键，则 \(\Delta\mathcal H/J=6-2k\)，严格降能当且仅当 \(k\ge4\)。
+
+把局部降能指示函数记为 \(f\)，把点集 \(S\subseteq D_e\) 上的自旋乘积记为
+\(\chi_S=\prod_{i\in S}\sigma_i\)。这些乘积构成八个二元变量上函数的正交基。
+中心异种时 \(\chi_{D_e}=(-1)^k\)，因为把六条外侧键两端的自旋乘积再相乘，就得到 \(\chi_{D_e}\)。
+在 \(\chi_{D_e}=+1\) 的 128 种填法中，降能填法有 \(2[\binom64+\binom66]=32\) 种。
+在另一组的 128 种填法中有 \(2\binom65=12\) 种。因此最高阶系数为
+\[
+ \widehat f(D_e)=2^{-8}\!\!\sum_{\xi\in\{\pm1\}^{D_e}}\!f(\xi)\,\chi_{D_e}(\xi)
+               =\frac{32-12}{256}=\Cstar .
+\]
+同时翻转所有自旋保持 \(f\)，所以奇数阶系数为零。对全图的键平均，得到
+\begin{equation}
+ p(\sigma)=p_{\le6}(\sigma)+\Cstar\,\bar Q_8(\sigma),\qquad
+ \bar Q_8=\frac1{2N}\sum_{e\in\mathcal E_L}\chi_{D_e}.
+ \label{decomp}
+\end{equation}
+这里 \(p_{\le6}\) 是其余零、二、四、六阶项的和。各项系数均由同一公式
+\(\widehat f(S)=2^{-8}\sum f\chi_S\) 得到。\(D_e\) 最大坐标跨度为 3，
+故 \(R\ge3\) 时 \(D_R\) 确定 \(p_{\le6}\)。用它预测 \(p\)，误差至多 \(5/64\)。
+给定这些低阶统计后，若再测一个量 \(\bar Q_8\)，便可精确算出 \(p\)。
+
+\lead{固定尺寸下的收紧}
+令 \(t_v=\prod_{w\sim v}\sigma_w\)。相邻端点的四近邻集合互不相交，并集恰为 \(D_e\)，
+故 \(\chi_{D_{\{u,v\}}}=t_ut_v\)。若有 \(B\) 条键的两端 \(t\) 符号相反，则 \(\bar Q_8=1-B/N\)。
+\(t\) 的均值由四点统计给出，同数据构型中 \(t\) 的少数符号个数 \(m\le N/2\) 相同。
+
+设 \(A\) 为带少数符号的点集（两种等多时任选一种），\(B_x,B_y\) 为两个方向上的边界键数。
+每个少数点至多贡献四条边，故 \(B\le4m\)。另记 \(|a|_L\) 为沿周期坐标到位移 \(a\) 的最短步数。
+沿最短路径逐步平移，集合对称差的三角不等式给出
+\[
+ |A\mathbin{\triangle}(A+(a,d))|\le |a|_L B_x+|d|_L B_y.
+\]
+对所有 \((a,d)\) 平均，左边为 \(2m(1-m/N)\)，右边为 \(LB/4\)，因为每个轴上的平均最短步数为 \(L/4\)。
+所以 \(B\ge4m/L\)。同组两构型的 \(B\) 最多相差 \(4m(1-1/L)\le2N(1-1/L)\)。由组内极差公式和式 \eqref{decomp}，
+\begin{equation}
+ E_L(R)\le \Cstar\left(1-\frac1L\right).
+ \label{finiteupper}
+\end{equation}
+
+\newpage
+\section{在有限环面上同时匹配两种统计}
+\lead{八种位置}
+在一个方块内用局部坐标 \((x,y)\) 着色，取
+\(c(x,y)=((x+y)\bmod4,(x-y)\bmod4)\)。两个余数同奇偶，按字典序编号为 1 至 8。
+取横坐标向右、纵坐标向下，周期单元为
+\[
+ \begin{pmatrix}1&3&6&8\\4&5&7&2\\6&8&1&3\\7&2&4&5\end{pmatrix}.
+\]
+若中心的两个余数为 \((a,d)\)，四个近邻取 \((a\pm1,d\pm1)\) 的四种组合。
+相邻中心的奇偶性相反。故每个完整的 \(D_e\) 恰好包含八种颜色各一次。
+
+\lead{在每种颜色上放自旋}
+令 \(H=L/2\)，将环面分成四个 \(H\times H\) 象限，编号 \((\alpha,\beta)\in\{0,1\}^2\)。
+每个象限放 \(8\times8\) 个边长为 \(s\) 的方块，取
+\[
+ s=\left\lfloor\frac{H-9R}{8}\right\rfloor
+   =\left\lfloor\frac{L-18R}{16}\right\rfloor .
+\]
+下文取 \(s\ge4\)。象限中第 \(i\) 列、第 \(j\) 行方块的左上角局部坐标为
+\((R+i(s+R),R+j(s+R))\)，\(0\le i,j<8\)。相邻方块间以及方块与象限外缘间均至少留 \(R\) 行或列。
+
+前七种颜色的符号 \(z_1,\ldots,z_7\) 用下列位生成，位值 \(d\) 映为 \((-1)^d\)。
+前四位依次取 \(i\) 的三个二进制位（低位在前）和 \(\alpha\)，后三位取 \(j\) 的低两位和 \(\beta\)。
+遍历全部 256 个方块，七位的 128 种组合各出现两次。在样品甲中取 \(z_8=\prod_{k=1}^7z_k\)，
+在乙中取其相反数。两图的块外背景都填 \(z_4=(-1)^\alpha\)。每个块内固定位置在全部块上正负各半，
+背景亦由水平半周期平移成对翻号。两图严格等成分。
+
+\lead{预定视野内的七点统计}
+任一跨度不超过 \(R\) 的窗至多接触一个方块。若接触，其格点都留在该方块的象限内。
+固定窗相对方块的位置，遍历全部方块。每个被观测格点只读一种 \(z_k\)，背景也只读 \(z_4\)。
+任意七个格点至多读到七种符号。均匀的正、负乘积组投影到任意七个坐标后，每种填法各有唯一的补全，
+故两组边缘分布相同。完全落在块外的窗在两图中逐点一致。这样计入了所有平移起点，包括跨方块边缘的窗。
+
+\lead{所有位移的两点统计}
+以 \(\sigma^+,\sigma^-\) 分别表示样品甲、乙，写成 \(\sigma^\pm=F\pm W\)。
+\(W\) 只在第 8 种位置取甲的符号，其余为零。水平或竖直平移 \(H\) 后，\(W\) 都翻号。
+在 \(F\) 中，来自前四种颜色及背景的部分在竖直半周期平移下不变，
+来自第 5 至 7 种颜色的部分在水平半周期平移下不变。
+因此对任意位移 \(d\)，\(\av{F(v)W(v+d)}=\av{W(v)F(v+d)}=0\)，尖括号为全图平移平均。
+两图的自旋两点乘积平均相同。结合成分相同，即得该位移上四种有序原子对的计数分别相同。
+
+\lead{概率差与极限}
+每个完全位于方块内的 \(D_e\)，在甲中的八点乘积是 \(+1\)，在乙中是 \(-1\)。
+每块有 \((s-3)(s-2)\) 条这样的水平键，竖直键数相同。跨边缘的键也至多接触一个方块，
+因为 \(D_e\) 的跨度为 3。若它缺少一种颜色的符号，甲乙的八点乘积在方块平均后相同。
+若连同背景读全八种符号，则每种恰读一次，贡献同方向的差。完全位于背景的键贡献相同。
+所以 \(\bar Q_8\) 的差至少为 \(2\cdot256(s-3)(s-2)/L^2\)。代入式 \eqref{decomp}，再取概率差的一半即得
+\begin{equation}
+ \Cstar\,\frac{256(s-3)_+(s-2)_+}{L^2}
+ \ \le\ E_L(R)\ \le\ \Cstar\left(1-\frac1L\right),
+ \qquad x_+=\max(x,0).
+ \label{sandwich}
+\end{equation}
+若 \(s<4\)，左侧就是零。固定 \(R\) 并让偶数 \(L\) 增大时，\(s/L\to1/16\)，两界同趋 \(5/64\)，证毕。
+同一证明适用于 \(R=R(L)\ge3\) 且 \(R/L\to0\)。式 \eqref{finiteupper} 也说明任何单一有限尺寸都达不到该上确界。
+
+\newpage
+\section{复算与已有工作}
+表中列出直接生成的三对有限样品。复算程序先枚举一个交换邻域的 256 种填法，
+再核对每幅样品的全部 \(L^2\) 个有向位移和局部七点边缘分布，并逐键重算交换前后的能量。
+在二元等成分条件下，每个位移的 BB 计数确定另外三种有序计数。
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+ \(L\)&\(R\)&\(s\)&甲、乙的降能键数&候选键数&概率差的一半\\
+\midrule
+194&3&8&6\,096，3\,536&75\,272&\(160/9409\)\\
+256&6&9&7\,968，4\,488&131\,072&\(435/32768\)\\
+384&6&17&32\,224，15\,144&294\,912&\(2135/73728\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+两点计数取自 B 占位数组的精确整数卷积。为检查七点数据，程序固定窗口相对方块的位置，
+把窗中每个格点在全部 256 块上的取值排成一列。只有在甲、乙两图中分别逐项相同的列才合并。
+若有八种不同的列，依次删掉一列，直接比较其余七列的联合直方图。这也覆盖每个更小的投影。
+其余未归组的窗口均逐点核对为相同。
+
+表中半差是对应有限尺寸的误差下界。式 \eqref{sandwich} 还可直接用于更大的样品。
+例如 \(R=6,\ L=16\,384\) 时 \(s=1\,017\)，公式给出的下界为
+\(2\,573\,025/33\,554\,432\)，约 7.6682 个百分点。这个数由方块内部的键数推得。
+代码用 Python 标准库，运行 \texttt{python verify.py} 即可复算。
+\href{https://github.com/SHIN09-git/square-lattice-seven-site-bound/tree/v1.0.0}{论文源文件与复算代码（v1.0.0）}
+
+Tartaglia 等已数出方格 Kawasaki 交换键的六个有效外邻 \cite{tartaglia}。
+以自旋乘积展开构型函数是合金团簇展开的标准方法 \cite{sanchez}。
+固定总乘积仍保留任意少一个坐标的独立性，见 Bradley 的定义 2.5 和引理 2.6(C) \cite{bradley}。
+Benjamini 等用低次多项式研究有限阶独立条件下布尔函数期望的上下界 \cite{bggp}。
+Fernández 与 Fritzen 已构造全距离两点相关相同的周期微结构 \cite{fernandez}。
+Pebody 的 \(k\)-deck 包含任意跨度的至多 \(k\) 点平移计数 \cite{pebody}，本文仅对两点开放全部跨度。
+本文证明的是这些观测条件下严格降能概率的锐常数，并给出逼近它的等成分有限构型。该界描述最坏构型，未对演化轨迹指定概率分布。
+
+\noindent\smallskip\textit{作者说明}\quad 本稿的推导、文字整理与复算代码编写使用了 OpenAI Codex 辅助。
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{tartaglia} A. Tartaglia, L. F. Cugliandolo and M. Picco.
+\href{https://arxiv.org/pdf/1607.04067}{Phase separation and critical percolation in bidimensional spin-exchange models}.
+\emph{EPL} \textbf{116}, 26001 (2016).
+\bibitem{sanchez} J. M. Sanchez, F. Ducastelle and D. Gratias.
+\href{https://doi.org/10.1016/0378-4371(84)90096-7}{Generalized cluster description of multicomponent systems}.
+\emph{Physica A} \textbf{128}, 334--350 (1984).
+\bibitem{bradley} R. C. Bradley.
+\href{https://arxiv.org/abs/1107.3854}{On possible mixing rates for some strong mixing conditions for \(N\)-tuplewise independent random fields}.
+arXiv:1107.3854 (2011).
+\bibitem{bggp} I. Benjamini, O. Gurel-Gurevich and R. Peled.
+\href{https://arxiv.org/abs/1201.3261}{On \(k\)-wise independent distributions and Boolean functions}.
+arXiv:1201.3261 (2012), Sec.~3.1.
+\bibitem{fernandez} M. Fernández and F. Fritzen.
+\href{https://doi.org/10.1098/rspa.2020.0568}{On the generation of periodic discrete structures with identical two-point correlation}.
+\emph{Proc. R. Soc. A} \textbf{476}, 20200568 (2020).
+\bibitem{pebody} L. Pebody.
+\href{https://doi.org/10.1017/S0963548303005807}{The reconstructibility of finite Abelian groups}.
+\emph{Combin. Probab. Comput.} \textbf{13}, 867--892 (2004).
+\end{thebibliography}
+\endgroup
+\end{document}
