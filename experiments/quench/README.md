@@ -10,6 +10,8 @@
 
 [轨迹汇总](results/summary.csv) · [逐幅结果](results/per_trajectory.csv) · [合并计数的结果](results/pooled.csv) · [模拟](simulate.py) · [复算](analyze.py) · [预印本 v1.0.0](../../preprint.pdf)
 
+后续研究逐幅比较了四点、五点与六点统计，并对其中一幅样品找齐能锁定 149 条降能键的最小形状组合。[末态阶数对照](terminal_orders.md) · [11 组最小解及其跨样品表现](six-site-combinations/README.md)
+
 ## 误差何时出现
 
 以下是 $128\times128$ 方格上 16 条轨迹的末态均值，时间为每格点 16,384 次候选交换。概率列用百分数，误差列用百分点。六点中点的**上限**是给定这幅图的低阶统计后，数学上保证的最大偏差。**实测误差**则用逐键计数的答案核对。表中的上限是各幅上限的平均值。

@@ -4,6 +4,8 @@
 
 [阅读预印本（PDF）](preprint.pdf) · [论文源码](preprint.tex) · [复算程序](verify.py) · [固定版本](https://github.com/SHIN09-git/square-lattice-seven-site-bound/releases/tag/v1.0.0)
 
+在一幅含 149 条降能键的分相样品上，已知五点及以下统计后，按局部频数区间判据，最少再测五种六点形状即可确定答案，共有 11 组最小解。在另外 167 幅样品上，各组均能缩窄一部分区间，新增的精确解均为零。[最小组合、证明与跨样品检验（v1.2.0）](experiments/quench/six-site-combinations/README.md) · [四点至六点的对照](experiments/quench/terminal_orders.md)
+
 [分相模拟与数据（v1.1.0）](experiments/quench/README.md)追踪了 168 条随机混合物的演化轨迹，并给出从单幅构型的六点统计计算误差区间的方法。在 $0.8T_c$ 的末次观测，$128\times128$ 方格上 16 幅样品均可精确求出降能概率。到了 $512\times512$，四幅样品的区间都有正宽度，中点预测的误差上限平均为 0.00715 个百分点。
 
 在等成分二元周期方格上，均匀选择一条最近邻键，尝试交换两个端点。每条异种最近邻键具有相同的正能量代价。本文计算一次交换使总能量**严格下降**的概率能够被预测到多准。
