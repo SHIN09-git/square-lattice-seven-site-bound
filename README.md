@@ -4,6 +4,8 @@
 
 [阅读预印本（PDF）](preprint.pdf) · [论文源码](preprint.tex) · [复算程序](verify.py) · [固定版本](https://github.com/SHIN09-git/square-lattice-seven-site-bound/releases/tag/v1.0.0)
 
+关于局部统计能否确定有效导电率，后续研究给出了三分之一窗口的反例。在高、低相导电率为 1 和 $1/16$ 的等面积样品中，每个偶数边长 $L\ge4$ 都能找到一对，两图的全距离两点统计、完整窗口图样频数均相同，导电率差超过 $1/25000$。指定的 $6690\times6690$ 样品对给出约 $1.080\times10^{-4}$ 的差。[导电率证明及复算（v1.3.0）](conductivity-window-bounds/threshold.md)
+
 在一幅含 149 条降能键的分相样品上，已知五点及以下统计后，按局部频数区间判据，最少再测五种六点形状即可确定答案，共有 11 组最小解。在另外 167 幅样品上，各组均能缩窄一部分区间，新增的精确解均为零。[最小组合、证明与跨样品检验（v1.2.0）](experiments/quench/six-site-combinations/README.md) · [四点至六点的对照](experiments/quench/terminal_orders.md)
 
 [分相模拟与数据（v1.1.0）](experiments/quench/README.md)追踪了 168 条随机混合物的演化轨迹，并给出从单幅构型的六点统计计算误差区间的方法。在 $0.8T_c$ 的末次观测，$128\times128$ 方格上 16 幅样品均可精确求出降能概率。到了 $512\times512$，四幅样品的区间都有正宽度，中点预测的误差上限平均为 0.00715 个百分点。
