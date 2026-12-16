@@ -61,3 +61,7 @@
 - [同一对三维反例的联合制造容差](combined-cubic/tolerance.md)：贯通、相同最小割与精确八点误差可共同保持。
 - [已定位稀疏探测的跨族复算](probe-certificates/probes.md)：在 256³ 同割样本上读取不足 3% 的标签，单图导率区间倍宽低于 2；有错位和标签负控。
 - [独立核验、复算记录与查新](finite-transport-paper/verification.md)：[最接近先例及比较](finite-transport-paper/prior-art.md)、[检索式](finite-transport-paper/search-queries.txt)。
+
+### Follow-up: Registered probes after structured perturbations
+
+[Five-port sparse-probe addendum (Chinese)](registered-probes/README.md) gives independently selectable geometry edits within the published envelope and two explicit directional certificates: under 1% or 3% exact voxel reads, the certified A/B separation exceeds 11.33 or 26.15 at phase contrast $10^6$. The acceptance checks require registered, exact labels, not arbitrary noisy sensing. The directory includes exact arithmetic and replay output.

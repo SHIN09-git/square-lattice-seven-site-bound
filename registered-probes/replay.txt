@@ -1,0 +1,21 @@
+1% cap: counts (167159, 153046)  A [63707/23451648, 38350161045143/3859200000000000]  B [41/540672, 1652853949/6895104000000]
+  display: widths 3.658104591 3.161139642  separation 11.332353901
+3% cap: counts (455719, 480181)  A [254401/64948224, 38350161045143/3859200000000000]  B [41/540672, 3614393473/24132864000000]
+  display: widths 2.536987758 1.975043141  separation 26.153208155
+base-A both budgets passed
+  original: 496155 width 1.978753638650681
+base-B both budgets passed
+  original: 467501 width 1.8873714732291078
+drop-A both budgets passed
+drop-B both budgets passed
+add-A both budgets passed
+add-B both budgets passed
+all-on-A both budgets passed
+  original: abstained mixed shoulder after 65572
+all-on-B both budgets passed
+  original: abstained mixed shoulder after 65572
+first-A both budgets passed
+  original: abstained mixed shoulder after 65572
+first-B both budgets passed
+  original: 461613 width 52.01917569337979
+PASS: discrete geometry, counts and rational bounds. See note for continuum proof.
