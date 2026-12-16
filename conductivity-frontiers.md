@@ -38,3 +38,6 @@
 ## 噪声稳定性后续
 
 - [三维全立方对称：有限阶统计噪声下的完整导率区间](noisy-cubic-voxels/README.md)。
+
+- [512² 与 1024² 有限尺寸反例与复算](finite-noise-gates/README.md)。
+- [二维噪声稳定性独立审阅](noisy-deck-audit/audit-zh.md)：有限尺寸界须有至少三阶统计，主结论不变。

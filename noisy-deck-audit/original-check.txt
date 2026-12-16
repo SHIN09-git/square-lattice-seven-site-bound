@@ -1,0 +1,9 @@
+existence: digits(L)=108182; bits(L)=359373union exponent > 3593737
+D6 <= 0.000097692012787 ; k+ >= 0.33332866672933 ; k- <= 0.00000300004201
+gap >= 0.33332566668733 ; ratio >= 111108.000063554 ; supremum ratio <= 111111.703704297
+L=1000 eta=1/4: TV gap <= 0.0187515780 ; all-high gap <= 0.0502810371
+checker bad-block rate 1/10000 : [ 0.49924990 , 0.50075123 ]
+checker bad-block rate 1/2500 : [ 0.49701305 , 0.50300491 ]
+stream: 4 blocks x 2 directions; exact face balance, means, energy PASS
+local complement TV: 1/2, 0, 0, 0 (both levels; fine only; coarse only; mixed)
+rotation and padding checks PASS

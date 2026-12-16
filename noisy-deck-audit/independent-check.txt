@@ -1,0 +1,24 @@
+H constant L>= 2 < 27.70721318
+H constant L>= 100 < 19.86721318
+L=1000 TV and all-high gap bounds: 0.018751577935 0.050281037013
+checker q = 1/10000 outward 0.499250008614 0.500751118051
+checker q = 1/2500 outward 0.497013473670 0.503004472201
+Schwarz-Pick tangent identities: 588 exact checks PASS
+D6 existence: 108182 digits; D <= 0.0000976920127869 k+ >= 0.333328666729332 k- <= 0.000003000042001 gap >= 0.333325666687332 ratio >= 111108.0000635544
+R6 separate existence: R <= 0.000024631622023 support * 2^264 >= 0.999999895691 gap >= 0.333325508792021 ratio >= 111107.8948024597
+T2 if K=1,2: COUNTEREXAMPLE 4x4 D2=E2=0; gap >=296/4095 >8/189
+even-L bracket boundaries and pad constraints: 120 PASS
+flux side 32 eta 1/4 exact mean resistance-energy x,y: 117757/50176 7519/3136
+flux side 128 eta 1/1000000 exact mean resistance-energy x,y: 288336165009855670075/1024006144009216 1098344825039257680355/4096024576036864
+flux side 64 eta 1/9 exact mean resistance-energy x,y: 1429/432 1471/432
+flux side 144 eta 8/9 exact mean resistance-energy x,y: 1183045/1115136 2661859/2509056
+flux side 96 eta 97/101 exact mean resistance-energy x,y: 625805885/613251072 7449983/7300608
+flux side 288 eta 3/5 exact mean resistance-energy x,y: 73183/56448 877855/677376
+direct face tests: 268800 pixel-directions PASS
+local coarse/fine laws: 560 triples + 6 directed controls; TV histogram [(Fraction(0, 1), 472), (Fraction(1, 64), 32), (Fraction(7, 32), 4), (Fraction(15, 64), 24), (Fraction(1, 4), 28)]
+orbit-channel L 4 seam 1 : 123 sets; exceptional translation counts 0 16
+orbit-channel L 6 seam 0 : 633 sets; exceptional translation counts 4 36
+orbit-channel L 8 seam 1 : 2019 sets; exceptional translation counts 0 36
+checker exhaustive L 3 : 512 maps; 282 with a good anchor
+checker exhaustive L 4 : 65536 maps; 38754 with a good anchor
+PASS: independent controls. Finite tests are not a universal proof.
