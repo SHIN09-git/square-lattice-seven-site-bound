@@ -43,3 +43,8 @@
 - [二维噪声稳定性独立审阅](noisy-deck-audit/audit-zh.md)：有限尺寸界须有至少三阶统计，主结论不变。
 - [256² 的计数刚性：万分之一强制平移等价](finite-noise-rigidity/pair-zh.md)。
 - [六对样品的精确最大总变差、256² 宽松对照](finite-noise-gates/exact-decks.md)；[256² 刚性的纯解析补遗](finite-noise-rigidity/ap-analytic-zh.md)。
+
+## 现实尺寸与制造误差
+
+- [两张图都双向贯通、六点统计仍接近](percolating-gates/README.md)：1024²，在一万倍相反差下连续导率相差十倍以上。
+- [原 D1024 的独立边界扰动与整像素失效](fabrication-tolerance/README.md)：严格容差界；此项仍是一通一断的旧构型。
