@@ -18,6 +18,7 @@
 
 ## 补遗
 
+- [三重旋转的完整五点结果](threefold-triple-lattice/README.md)。
 - [六重旋转对称与三点摘要](sixfold-triple-recovery/README.md)。
 - [一个 64 位编码覆盖整个反差区间](contrast-code64/README.md)。
 
