@@ -49,3 +49,4 @@
 - [两张图都双向贯通、六点统计仍接近](percolating-gates/README.md)：1024²，在一万倍相反差下连续导率相差十倍以上。
 - [原 D1024 的独立边界扰动与整像素失效](fabrication-tolerance/README.md)：严格容差界；此项仍是一通一断的旧构型。
 - [128³ 与 256³ 的严格三维反例](finite-voxel-gates/README.md)：两相各半且全立方对称，八点最大总变差低于万分之一。
+- [双贯通图对的联合制造容差](fabrication-tolerance/both.md)：共模粗糙边缘、独立有限接点误差下，仍过六点统计门槛并相差十倍以上。
