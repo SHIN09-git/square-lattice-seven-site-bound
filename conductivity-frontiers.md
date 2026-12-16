@@ -34,3 +34,7 @@
 - `cd noisy-deck-stability; python -B check.py`
 
 这些复算验的是精确常数、离散模板和小样本证书，不是靠枚举验证巨型样品，也不替代解析证明。
+
+## 噪声稳定性后续
+
+- [三维全立方对称：有限阶统计噪声下的完整导率区间](noisy-cubic-voxels/README.md)。
