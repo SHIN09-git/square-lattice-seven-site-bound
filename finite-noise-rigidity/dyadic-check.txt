@@ -1,0 +1,10 @@
+A,B -1 -1 prefix 4 outer 2 pass 1
+A,B -1 0 prefix 135 outer 6 pass 0
+A,B -1 1 prefix 1 outer 0 pass 0
+A,B 0 -1 prefix 135 outer 6 pass 0
+A,B 0 1 prefix 135 outer 6 pass 0
+A,B 1 -1 prefix 1 outer 0 pass 0
+A,B 1 0 prefix 135 outer 6 pass 0
+A,B 1 1 prefix 4 outer 2 pass 1
+Saturated extensions, opposite basal triangle: [(-1, 0, 0), (0, -1, 0), (0, 0, 1)]
+PASS: exact finite controls, not a search over large maps.

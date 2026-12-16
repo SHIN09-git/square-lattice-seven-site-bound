@@ -1,0 +1,9 @@
+PASS: quotient, cross and square regressions.
+reflection-invariant nonnegative layers by mass: [8, 64, 344, 1744, 7400, 29632]
+nonzero stationary signed tables by TV: [0, 10, 20, 170, 472, 2424]
+p = (-2, 2, -2, 0, -2) tau = -1 count = 1
+p = (0, 2, 0, 0, -2) tau = 1 count = 2
+p = (0, 2, 0, 0, 0) tau = 1 count = 5
+p = (0, 2, 0, 0, 2) tau = 1 count = 2
+p = (2, 2, 2, 0, 2) tau = 3 count = 1
+PASS: all 11 survivors have odd tau.

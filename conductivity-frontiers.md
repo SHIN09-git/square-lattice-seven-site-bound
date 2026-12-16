@@ -41,3 +41,4 @@
 
 - [512² 与 1024² 有限尺寸反例与复算](finite-noise-gates/README.md)。
 - [二维噪声稳定性独立审阅](noisy-deck-audit/audit-zh.md)：有限尺寸界须有至少三阶统计，主结论不变。
+- [256² 的计数刚性：万分之一强制平移等价](finite-noise-rigidity/pair-zh.md)。
