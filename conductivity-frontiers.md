@@ -56,3 +56,5 @@
 - [同最小删边数的短、长蛇形反例](percolating-gates/serpentine.md)：在 1,000 倍相反差下已有严格十倍差。
 - [旧 D1024 全图独立随机翻相界](fabrication-tolerance/iid.md)：包括接口，不以试验频率估算；共用翻转图时另保统计误差。
 - [真实的三维统计中点与 24 体素变更反例](finite-transport-paper/realizable-midpoints.md)：可实现观测下的预测下界和独立复算。
+- [少量微观查询的严格预测界](probe-certificates/query-law.md)：分开验证点标签的查询成本和不依赖先验族的局部证书。
+- [三维两相、同绕行最小割的有限反例](combined-cubic/README.md)：128³、256³ 的未扰动基准；不预先声称制造容差。
