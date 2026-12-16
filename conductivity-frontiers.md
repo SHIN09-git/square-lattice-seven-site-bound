@@ -53,3 +53,4 @@
 - [双贯通、同孔形和同短窗直方图的二维反例](percolating-gates/pore-exchange.md)：严格十倍导率差；此处窗口为单窗统计。
 - [分散局部缺陷的二维与三维调和壳界](fabrication-tolerance/shells.md)：可认证大量隔离缺陷；不适用于细接点或成串裂纹。
 - [双图双相均三轴贯通的有限三维反例](finite-voxel-gates/bipercolating.md)：两个尺寸的四个相区各只有一个共面连通分量。
+- [同最小删边数的短、长蛇形反例](percolating-gates/serpentine.md)：在 1,000 倍相反差下已有严格十倍差。
