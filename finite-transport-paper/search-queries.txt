@@ -1,0 +1,118 @@
+Finite conductivity examples | public literature search
+16 December 2026 UTC / 17 December 2026 UTC+8.
+Public web search; primary papers, preprints and publisher records followed
+by title, DOI or direct link. The 22 groups below record query strings for
+repeating the search. Invisible characters removed; exploratory searches include
+spelling variants and misspellings. Results change over time; this is not an
+indexed-database coverage claim. See prior-art.md for screening and limits.
+
+[deg]
+Torquato Jiao two point degeneracy microstructures connectivity cluster function effective conductivity DOI exact degeneracy 2010 examples
+higher order correlation functions microstructure conductivity degeneracy counterexample two-phase heterogeneous media reconstruction sharp same conductivities Torquato Skolnick 2021
+same two point correlation function conductivity ratio composite structures counterexample pore connectivity percolation conductivity precise equality numerical conductivity three dimensions
+inverse reconstruction from two point statistics different effective conductivity contradictory results 3D permeability nonunique heterogeneous materials higher order n-point degeneracy conductivity
+
+[transport]
+"conductivity" "identical" "two-point" microstructures different conductivity periodic Fritzen maximum difference higher 3-point degeneracy
+"two-point" "effective conductivity" identical correlations bounds sharp macroscopically isotropic heterogeneous counterexamples extremal property 3D Keating
+"three-point" degeneracy microstructures correlation identical conductivity transport properties homometric pair structures conductivity sharp bounds examples
+"conductivity" "two-point correlation" different effective properties "degen*" homometric counterexamples 2026 uncertainty periodic
+
+[classical]
+Hashin Shtrikman 1962 effective magnetic permeability multiphase materials two phase bounds variational principles precise PDF
+Milton 1981 bounds transport optical two-component composite materials higher order microstructure parameters conductivity bounds Beran 1965 conductivity
+Torquato reciprocal relations bounds effective conductivity n point statistical correlation function three-point parameter third-order 1985 DOI
+higher order conductivity bounds m-point probability functions strongly heterogeneous composites variational estimates Milton Torquato Brown Sen
+
+[bounds]
+site:pubs.aip.org A Variational Approach to the Theory of the Effective Magnetic Permeability of Multiphase Materials 1962 Hashin
+site:journals.aps.org effective electrical conductivity of two-phase disordered composite media Torquato three-point bounds conductivity four-point Brown
+site:torquato.princeton.edu conductivity bounds three-point effective conductivity five-point correlations Beran Milton Torquato n point
+site:pubs.aip.org three-point upper bounds effective conductivity isotropic composite materials Beran Torquato Milton microstructure correlation
+
+[HS]
+"1.1728579" "3125" "effective" site:pubs.aip.org/aip/jap/article
+"Effective Magnetic Permeability of Multiphase" Hashin Shtrikman pdf 1962 original pdf conductivity page boundaries
+"Hashin" "Shtrikman" "conductivity" variational multiphase 1962 site:cris.tau.ac.il OR site:weizmann.elsevierpure.com OR site:weizmann.ac.il OR site:osti.gov
+
+[recon]
+"k-deck" finite abelian groups reconstruction "Pebody" Matthew 6 points higher rank 2026
+"reconstruction" "finite abelian groups" subsets k-decks Casper Orozco translation deck Jaming modulo two group number points 2026
+reconstruction finite abelian groups points k-decks periodic binary images stability noisy reconstruction subset triple correlation joint correlation Matthew Orozco
+multireference alignment noisy bispectrum finite cyclic group recovery stability autocorrelation Bendory uniqueness inversion lower bound zero Fourier
+
+[casper]
+"Reconstructing rational functions" "higher autocorrelations" arxiv "finite Abelian" 2026
+"finite" "reconstruction" "Pebody" "Casper" Orozco Fourier support reconstruction numbers arxiv
+"multisets" k-deck finite rank 2d + 2 "Orozco" abelian recovery thin torus translation identity
+
+[pebody]
+"Reconstructibility of Finite Abelian Groups" "r(G)" pdf Pebody 2-groups 3r 2004 2026 multisets
+"Pebody" "reconstruction" rank exponent "abelian" "multisets" 2-group 2r+2 2026 cyclic autocorrelations arxiv conjecture
+rank "Pebody" "multisets" finite abelian k-decks direct products reconstruction rank groups multisets 2-groups sharp 2026
+
+[cert]
+"guaranteed" "homogenized" coefficients FFT bounds homogenization periodic conductivity Vondrejc upper lower self dual 2015 exact integration
+"conductivity" periodic "upper and lower bounds" finite element cell problem numerical homogenization rigorous guaranteed complementary variational primal dual scalar finite elements
+"periodic" energy estimates small volume fraction perturbation electromagnetic conductivity homogenized coefficients stability L1 Meyers homogenization 2 phase symmetric uniform ellipticity conductivity Hölder
+periodic conductivity bounds two phase separated domains stability L1 perturbations conductivity tensor homogenized coefficients quantitative Meyers Sobolev homogenized coefficient matrix localization
+
+[meyers]
+"An Lp-estimate for the gradient of solutions" elliptic Meyers original paper 1963 Scuola Normale Pisa pdf
+Meyers regularity "homogenized coefficients" "continuity" periodic conductivity "L1" perturbation coefficient matrices estimates H-convergence order higher integrability
+"Meyers" Lp stability "homogenized matrix" perturbations stationary periodic coefficients continuity Hölder estimates elliptic shift finite differences
+
+[cluster]
+site:pnas.org two-point cluster function reconstruction Jiao Stillinger Torquato superior descriptor heterogeneous materials 2009
+site:pubs.aip.org Toroquato two-point cluster function same cluster continuum 1988 lineal path Lu
+higher order cluster function n-point probability microstructure inverse conductivity percolation bicontinuous phases 3D cluster Jiao degenerate microstructure
+lineal path function conducting phase microstructure reconstruction two-point cluster approximate same conductivity opposite percolation degenerate
+
+[jiao]
+"a superior descriptor" Jiao reconstructing random media PNAS connectivity 2009 heterogeneous two point cluster function Torquato
+"two-point cluster function" "1988" "Torquato" DOI introduction cluster statistic 1988 Stell connectedness
+
+[amb3d]
+"effective conductivity" "three-point" "degenerate" random heterogenous structures highly conducting phases topologically different worst case ambiguity
+"identical" "n-point correlation functions" microstructures conduction transport counterexample channel bottleneck percolating conductivity 2026
+
+[amb8]
+"eight-point" "effective conductivity" correlations reconstruction composite ambiguous counterexample statistics
+"effective conductivity" "higher-order" "two-point" "non-uniqueness" heterogeneous media reconstruction ambiguity maximum error bounds periodic
+"8-point" "conductivity" "homogenization" periodic voxels two phase media statistical bounds ambiguity construction
+
+[raissi]
+"Maziar Raissi" "conductivity" "twins" high-order all 3d statistics electrode matching December 2026 arxiv conductivity partial identification transport
+site:arxiv.org 2026 conductivity voxels high contrast three-dimensional statistics ambiguity percolation stereology matching effective transport lower bound periodic electrode
+conductivity ambiguity exact dual certificates percolation conductivity 'partial identification' electrode matching topology connectivity statistics reconstruction 2026
+
+[xyz]
+"homometric" "conductivity" composite structure two point correlation effective electric 3D ambiguity partial reconstruction transport conductivity
+"indistinguishable" "two-point" "effective conductivity" microstructures conductivity homogeneous periodic finite numerical lower bound
+"three-point statistics" "effective conductivity" indistinguishable homometry percolation hyperuniform grid degeneracy conductivity symmetry periodic
+
+[umep]
+"Universal Microstructure Embedding" "Theorem" conductivity "correlation" 2026
+"effective conductivity" "homometric microstructures" conductivity ambiguous two point 2026 exact degeneracy voxel physics
+
+[necks]
+Kozlov Berlyand Papanicolaou asymptotic effective conductivity narrow gaps high contrast composites rigorous bounds three dimensions closely spaced inclusions variational fields
+conductivity of concentrated suspensions of perfectly conducting spheres high contrast narrow gaps effective resistivity periodic Berlyand Kolpakov 3D Keller 1963 contact points bounds
+
+[mincut]
+"minimum cut" "effective conductivity" porous materials 3D microstructure through-plane max-flow electrode conductivity current pathways geometrical descriptors
+"percolation" "bottlenecks" "effective conductivity" network skeleton periodic composite conductivity microstructure conductance topologically equivalent 3D conductivity morphology
+
+[refmeta]
+"Discrete network approximation for highly-packed composites" 3D Berlyand Springer doi Novikov 2005 10.1007
+"Guaranteed upper" Č. Marek Vondrejc 2015 2016 volume 297 pages DOI FFT
+"Bispectrum Inversion" Bendory 2018 1037 1050 10.1109 IEEE 2018
+
+[hsbounds]
+"Hashin Shtrikman" conductivities bounds periodic cell multiphase conductivity trace Murat Tartar Lipton Milton two-phase upper bounds Nesi dimension conductivity effective composites sharp proof
+site:arxiv.org "Hashin-Shtrikman" conductivity scalar "trace" upper bounds multiphase any dimension Silvestre inverse
+
+[directcomparison]
+"microstructure" "conductivity" "sensitivity" "two-point" "homometric" matching connectivity ambiguity "effective" variational bounds 2025 2026
+site:arxiv.org 2026 "effective conductivity" "two-point" bound three point two-phase Torquato rigorous microstructure high contrast Hashin Shtrikman
+"effective transport" "microstructures" "indistinguishable" "n-point" partial identification Torquato degenerate lattices worst-case conductivity

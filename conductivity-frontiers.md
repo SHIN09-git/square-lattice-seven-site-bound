@@ -60,3 +60,4 @@
 - [三维两相、同绕行最小割的有限反例](combined-cubic/README.md)：128³、256³ 的未扰动基准；不预先声称制造容差。
 - [同一对三维反例的联合制造容差](combined-cubic/tolerance.md)：贯通、相同最小割与精确八点误差可共同保持。
 - [已定位稀疏探测的跨族复算](probe-certificates/probes.md)：在 256³ 同割样本上读取不足 3% 的标签，单图导率区间倍宽低于 2；有错位和标签负控。
+- [独立核验、复算记录与查新](finite-transport-paper/verification.md)：[最接近先例及比较](finite-transport-paper/prior-art.md)、[检索式](finite-transport-paper/search-queries.txt)。
