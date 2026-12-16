@@ -1,0 +1,35 @@
+# 导电率三线研究：证明稿与复算材料
+
+本包是周期二元体素模型的数学研究稿。不是制样或实验报告，未同行评审。前三组是本轮结果，其余目录是复算所依赖的旧稿。
+
+## 1. 更一般的定律
+
+看 [二维、三维及任意维的指数](deck-response-law/README.md) 和 [固定一对样品的全反差下界](uniform-contrast-transfer/README.md)。二维等体积四重对称的标量结果不能直接套到三维全立方对称材料：完整五点统计的最坏误差在三维是六次而不是七次；七点仍可遗漏八次项，八点才统一保证精确。该阶数针对全部周期，不保证固定分辨率出现明显差距。全反差证明未给出可用的最小样品尺寸或实用误差常数。
+
+## 2. 比六点表廉价的预测特征
+
+看 [稀疏电阻图的证明与小样本](corner-graph-bridge/README.md)。在二维周期正方像素模型，给定分割图、相导率和方向，用一个图电导值即可把连续导电率夹在上下端之比不超过 11/6 的区间。相导率之比不超过一百万且图求解满足指定认证精度时，一字节存档仍给出上下端之比小于 2 的区间。不用生成六点表，但仍须有图像和解一次稀疏方程；不是一字节原始成像，也不是直接保证排名。S 样例用码即可认证两图超过 500 倍；A 的码区间重叠；Q 上图值会排反，区间拒判。
+
+[较小的连通反例](cluster-obstruction/README.md)和[更强但巨大的分析反例](cluster-information-limit/README.md)解释了为什么「有路」不够：双向笔直贯通、高相分量及低相孔洞等信息均相同，仍可有差异。这些反例不否定测量瓶颈容量；也未证明能从两三点表和几个低成本实体测量得到同样的精度。
+
+## 3. 有噪声时的稳定性
+
+看 [定义、定理与复算索引](noisy-deck-stability/README.md)。仅靠不限周期的有限阶统计，所有联合分布很接近也不能保证导率接近。反过来，若已知理想参考，并能控制不符合其局部图样的窗口比例，误差可以随比例线性收缩。例：相导率 1 与 1/4 的理想棋盘导电率为 0.5；总体异常 4×4 窗口率至多 0.01%，则任意方向误差小于 0.000752。这个数不是任意材料保证，也不能把有限抽样频率当成总体频率。
+
+## 补遗
+
+- [六重旋转对称与三点摘要](sixfold-triple-recovery/README.md)。
+- [一个 64 位编码覆盖整个反差区间](contrast-code64/README.md)。
+
+## 复算
+
+从此目录运行，下列脚本均在本轮独立重跑。Python 保留 assert（不要加 -O）。一般定律脚本需要 NumPy、threadpoolctl；图值及回放需要 NumPy、SciPy，局部恒等式脚本需要 SymPy；其余见各目录说明。
+
+- `OPENBLAS_NUM_THREADS=1 python -B deck-response-law/verify.py`
+- `python -B uniform-contrast-transfer/templates.py`
+- `python -B cluster-information-limit/check_frames.py`
+- `python -B cluster-obstruction/rings.py`
+- `cd corner-graph-bridge; python -B audit.py; OPENBLAS_NUM_THREADS=1 python -B replay.py`
+- `cd noisy-deck-stability; python -B check.py`
+
+这些复算验的是精确常数、离散模板和小样本证书，不是靠枚举验证巨型样品，也不替代解析证明。
