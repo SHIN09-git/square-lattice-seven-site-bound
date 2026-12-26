@@ -51,3 +51,9 @@ $5/64$ 是 **7.8125 个百分点的绝对误差**。相同输入下，两幅构�
 建议引用为 SHIN09-git（2026），《七点统计预测方格交换降能概率的锐界》，预印本 v1.0.0。[版本记录](https://github.com/SHIN09-git/square-lattice-seven-site-bound/releases/tag/v1.0.0)
 
 本稿的推导、文字整理与复算程序编写使用了 OpenAI Codex 辅助。
+
+## 授权 / License
+
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。
+
+See [license scope, exceptions and covered snapshots](LICENSING.md).
